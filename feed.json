@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Filomena",
+    "description": "",
+    "home_page_url": "https://github.com/ErickSoares3/Filomena",
+    "feed_url": "https://github.com/ErickSoares3/Filomena/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Erick"
+    },
+    "items": [
+    ]
+}
