@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Filomena</title>
-    <link href="https://github.com/ErickSoares3/Filomena/feed.xml" rel="self" />
-    <link href="https://github.com/ErickSoares3/Filomena" />
+    <link href="https://ericksoares3.github.io/Filomena/feed.xml" rel="self" />
+    <link href="https://ericksoares3.github.io/Filomena" />
     <updated>1969-12-31T21:00:00-03:00</updated>
     <author>
         <name>Erick</name>
     </author>
-    <id>https://github.com/ErickSoares3/Filomena</id>
+    <id>https://ericksoares3.github.io/Filomena</id>
 
 </feed>
